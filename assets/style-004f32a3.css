@@ -23,8 +23,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inher
 .sec--next{padding-top:64px}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 40px;flex-wrap:wrap;margin-bottom:28px}
 .head>div:first-child p{max-width:610px}
-.head .head__sub{font-size:1.2rem;line-height:1.4;margin-top:10px}
-.head .head__note{color:#cbbdbd;margin-top:6px}
+.head p{color:#cbbdbd;margin-top:8px;text-wrap:balance}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22);border-radius:var(--r);font-weight:600;font-size:15px;line-height:1.2;text-decoration:none;transition:background .15s,border-color .15s}
 .btn:hover{background:rgba(243,236,227,.1);border-color:var(--text)}
 .btn--main{box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 30px rgba(255,90,76,.28);background:var(--coral);border-color:var(--coral);color:#1b0709}
@@ -258,7 +257,7 @@ h3,.exp h3{font-size:1.55rem}
 .nums{grid-template-columns:repeat(6,1fr);margin-top:12px}
 .nums>div{grid-column:span 2;padding:13px 6px 13px 13px}.nums>div:nth-child(n+4){grid-column:span 3;border-top:1px solid rgba(255,255,255,.13)}.nums>div:nth-child(4){border-left:0}
 .nums dd{font-size:2.2rem}.nums dt{font-size:13px}
-.adv,.exp{grid-template-columns:minmax(0,1fr);gap:10px}.exp li{padding:16px 18px 18px}.adv .card{padding:17px 18px 18px}.adv__top{gap:13px}.adv h3{font-size:1.6rem}.adv p{margin:10px 0 14px;font-size:inherit}.adv dl{gap:14px;padding-top:12px}.adv dd{font-size:1.9rem}.adv dt{font-size:13px}.ico{width:42px;height:42px}.head .head__sub{font-size:1.08rem}.exp li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}.exp .ico{width:36px;height:36px;margin:0}.exp p{grid-column:1/-1}.tool{grid-template-columns:1fr;gap:6px}
+.adv,.exp{grid-template-columns:minmax(0,1fr);gap:10px}.exp li{padding:16px 18px 18px}.adv .card{padding:17px 18px 18px}.adv__top{gap:13px}.adv h3{font-size:1.6rem}.adv p{margin:10px 0 14px;font-size:inherit}.adv dl{gap:14px;padding-top:12px}.adv dd{font-size:1.9rem}.adv dt{font-size:13px}.ico{width:42px;height:42px}.exp li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}.exp .ico{width:36px;height:36px;margin:0}.exp p{grid-column:1/-1}.tool{grid-template-columns:1fr;gap:6px}
 .adv li:nth-child(-n+2) p{font-size:inherit}.card p{margin-top:4px}
 .case{padding:22px 0 0;gap:13px}.case h3{font-size:1.75rem}.case__org{margin-top:4px}
 .case__nums{gap:6px}.case__nums dd{font-size:1.8rem}.case__nums dt{font-size:12.5px;line-height:1.3}
